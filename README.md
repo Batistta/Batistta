@@ -1,6 +1,6 @@
 
 <div>
-  <img style="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=header&reversal=false&text=Vitor%20Batista&fontSize=70&fontColor=DDDDDD&fontAlign=50&fontAlignY=50&stroke=-&animation=twinkling&descSize=13&descAlign=50&descAlignY=50&textBg=false&color=CB2957"  />
+  <img style="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=header&reversal=false&text=Vitor%20Freitas&fontSize=70&fontColor=DDDDDD&fontAlign=50&fontAlignY=50&stroke=-&animation=twinkling&descSize=13&descAlign=50&descAlignY=50&textBg=false&color=CB2957"  />
 </div>
 
 ###
